@@ -1,4 +1,45 @@
 {
-  "stats": "0 passed, 0 failed out of 0",
-  "tests": []
+  "stats": "3 passed, 7 failed out of 10",
+  "tests": [
+    {
+      "name": "reactstrap ve bootstrap paketleri kurulmuş mu?",
+      "state": "pass"
+    },
+    {
+      "name": "App.jsx'e bootstrap css'i dokümantasyondaki gibi import edilmiş mi?",
+      "state": "fail"
+    },
+    {
+      "name": "App içinde handleAddMember adında bir fonksiyon tanımlanmış mı?",
+      "state": "fail"
+    },
+    {
+      "name": "NewMemberForm componenti oluşturulmuş mu?",
+      "state": "pass"
+    },
+    {
+      "name": "NewMemberForm içinde reactstrap form elemanları (Form, FormGroup, Label, Input) kullanılmış mı?",
+      "state": "fail"
+    },
+    {
+      "name": "NewMemberForm formu submit edildiğinde addMember doğru veriyle çağrılıyor ve axios doğru adrese istek atıyor mu?",
+      "state": "fail"
+    },
+    {
+      "name": "Kullanıcı başarılı response sonrası state'e ekleniyor mu?",
+      "state": "fail"
+    },
+    {
+      "name": "Form submit sonrası başarılı response ile form sıfırlanıyor mu?",
+      "state": "fail"
+    },
+    {
+      "name": "CoworkerList.jsx componentı oluşturulmuş mu?",
+      "state": "pass"
+    },
+    {
+      "name": "CoworkerList render edildiğinde Coworker bileşenlerini gösteriyor mu?",
+      "state": "fail"
+    }
+  ]
 }
