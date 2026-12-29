@@ -1,7 +1,11 @@
 import Coworker from "./Coworker";
 
-function CoworkerList() {
-  return <h1>merhaba</h1>;
+export default function CoworkerList({ members }) {
+  return (
+    <div>
+      {members.map((person) => (
+        <Coworker key={person.email} person={person} />
+      ))}
+    </div>
+  );
 }
-
-export default CoworkerList;
