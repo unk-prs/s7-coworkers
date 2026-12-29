@@ -1,6 +1,8 @@
 import { useState } from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./App.css";
+import NewMemberForm from "./components/NewMemberForm.jsx";
+import CoworkerList from "./components/CoworkerList.jsx";
 
 const team = [
   { fullName: "John Doe", email: "john.doe@somewhere.com", notes: "" },
@@ -13,6 +15,9 @@ const team = [
 
 function App() {
   const [members, setMembers] = useState(team);
+  function handleAddMember(person) {
+    setMembers((previousMembers) => [...previousMembers, person]);
+  }
 
   return (
     <div className="main-container">
@@ -23,7 +28,7 @@ function App() {
             NewMemberForm componentı aşağıdaki gibi kullanılmalı.
             Gerekli dosyayı oluşturup kodları yazdıktan sonra alttaki satırı yorumdan çıkar.
           */}
-          {/* <NewMemberForm addMember={handleAddMember} /> */}
+          <NewMemberForm addMember={handleAddMember} />
         </div>
         <div className="list-container">
           <h2>Takım arkadaşların</h2>
@@ -31,7 +36,7 @@ function App() {
             CoworkerList componentı aşağıdaki gibi kullanılmalı.
             Gerekli dosyayı oluşturup kodları yazdıktan sonra alttaki satırı yorumdan çıkar.
           */}
-          {/* <CoworkerList members={members} /> */}
+          <CoworkerList members={members} />
         </div>
       </div>
     </div>
